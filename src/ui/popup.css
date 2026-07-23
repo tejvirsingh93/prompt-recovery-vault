@@ -1,0 +1,123 @@
+html,
+body {
+  margin: 0;
+}
+
+body {
+  width: 400px;
+}
+
+.pv-popup-root {
+  background: var(--pv-bg-grad);
+  display: flex;
+  flex-direction: column;
+  height: 560px;
+  overflow: hidden;
+}
+
+.pv-popup-header {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 10px;
+  padding: 14px 16px 10px;
+}
+
+.pv-popup-logo {
+  border-radius: 9px;
+  flex-shrink: 0;
+  height: 30px;
+  width: 30px;
+}
+
+.pv-popup-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.pv-popup-header h1 {
+  color: var(--pv-text);
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.pv-popup-header p {
+  color: var(--pv-text-2);
+  font-size: 11.5px;
+  margin: 1px 0 0;
+}
+
+.pv-popup-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  padding: 2px 16px 14px;
+}
+
+/* header tracking switch */
+
+#trackSwitch {
+  margin-right: 2px;
+}
+
+.pv-stale-note {
+  color: var(--pv-text-3);
+  flex-shrink: 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  padding: 0 2px;
+}
+
+/* toolbar (search + tabs) */
+
+.pv-toolbar {
+  display: grid;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+/* scrolling list area */
+
+.pv-list-scroll {
+  flex: 1;
+  margin: 0 -6px;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 2px 6px 6px;
+}
+
+.pv-list-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.pv-list-scroll::-webkit-scrollbar-thumb {
+  background: var(--pv-outline);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+
+.pv-list-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--pv-text-3);
+  background-clip: padding-box;
+  border: 2px solid transparent;
+}
+
+/* settings view */
+
+.pv-view-header {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.pv-view-header h2 {
+  font-size: 13.5px;
+  font-weight: 600;
+  margin: 0;
+}

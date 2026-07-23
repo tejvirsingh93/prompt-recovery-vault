@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Recovery Vault",
+  "description": "Recover prompts typed into ChatGPT and Claude with local-only draft tracking and checkpoints.",
+  "version": "1.1.0",
+  "permissions": [
+    "storage",
+    "alarms",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*",
+    "https://claude.ai/*"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "action": {
+    "default_title": "Prompt Recovery Vault",
+    "default_popup": "src/ui/popup.html",
+    "default_icon": {
+      "16": "src/ui/extension_logo.png",
+      "32": "src/ui/extension_logo.png",
+      "48": "src/ui/extension_logo.png",
+      "128": "src/ui/extension_logo.png"
+    }
+  },
+  "icons": {
+    "16": "src/ui/extension_logo.png",
+    "32": "src/ui/extension_logo.png",
+    "48": "src/ui/extension_logo.png",
+    "128": "src/ui/extension_logo.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "src/shared/constants.js",
+        "src/shared/utils.js",
+        "src/adapters/registry.js",
+        "src/adapters/chatgpt-adapter.js",
+        "src/adapters/claude-adapter.js",
+        "src/ui/shared-ui.js",
+        "src/content/content-script.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prompt Recovery Vault</title>
+    <link rel="stylesheet" href="shared-ui.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="pv-root pv-popup-root">
+      <header class="pv-popup-header">
+        <img class="pv-popup-logo" src="extension_logo.png" alt="" />
+        <div class="pv-popup-heading">
+          <h1>Prompt Vault</h1>
+          <p id="headerCaption">Automatic prompt backup</p>
+        </div>
+        <button id="trackSwitch" type="button" class="pv-switch" role="switch" aria-checked="false" aria-label="Save drafts in this chat" title="Save drafts in this chat" hidden></button>
+        <button id="settingsButton" type="button" class="pv-icon-button" aria-label="Settings" title="Settings"></button>
+      </header>
+      <main id="popupApp" class="pv-popup-main"></main>
+      <div id="snackbar" class="pv-snackbar" role="status" aria-live="polite">
+        <span class="pv-snackbar-message"></span>
+        <button type="button" class="pv-snackbar-action" hidden></button>
+      </div>
+    </div>
+    <script src="../shared/constants.js"></script>
+    <script src="../shared/utils.js"></script>
+    <script src="shared-ui.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
