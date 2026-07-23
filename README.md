@@ -10,7 +10,7 @@ The extension watches supported prompt editors, saves debounced checkpoints in C
 
 ## Product Demo
 
-**[Watch the Product Demo (~1 min 30 sec)](__DEMO_URL__)**
+**[Watch the Product Demo (~1 min 30 sec)](https://github.com/tejvirsingh93/prompt-recovery-vault/releases/download/v1.1.0/PromptVault_Master_1080p.mp4)**
 
 The demo shows automatic capture in ChatGPT, draft discovery in the extension popup, copy/star/delete controls, and the equivalent recovery flow in Claude.
 
